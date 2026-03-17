@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-25T21:52:58 IST" name="Suite" finished-at="2026-01-25T21:53:51 IST" duration-ms="52920">
+    <groups>
+    </groups>
+    <test started-at="2026-01-25T21:52:58 IST" name="Test" finished-at="2026-01-25T21:53:51 IST" duration-ms="52920">
+      <class name="tests.FlipkartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FlipkartTest@409bf450]" started-at="2026-01-25T21:52:58 IST" name="setup" finished-at="2026-01-25T21:53:05 IST" duration-ms="7157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateAndSaveExcel()[pri:0, instance:tests.FlipkartTest@409bf450]" started-at="2026-01-25T21:53:05 IST" name="validateAndSaveExcel" finished-at="2026-01-25T21:53:44 IST" duration-ms="38696" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateAndSaveExcel -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FlipkartTest@409bf450]" started-at="2026-01-25T21:53:44 IST" name="tearDown" finished-at="2026-01-25T21:53:51 IST" duration-ms="6974" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FlipkartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
